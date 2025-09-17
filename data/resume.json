@@ -1,0 +1,132 @@
+{
+  "about": {
+    "name": "Sruthi Dasari",
+    "title": "MBA Candidate | Aspiring Business Professional | NCC Cadet",
+    "bio": "Dedicated and results-driven professional with hands-on experience seeking to further develop and excel in a dynamic work environment. I am passionate about Customer Relationship Management, Market Research, Strategic Planning, and Digital Marketing. With an academic foundation in Business Management and Commerce (Computer Applications), I bring strong skills in communication, project management, and adaptability. My internship experience at Salesforce has strengthened my understanding of business processes and technology applications. I am committed to continuous learning and contributing effectively to organizational goals.",
+    "photo": "assets/profile.jpg",
+    "location": "Hyderabad, IN"
+  },
+  "contact": {
+    "email": "sruthidasari39@gmail.com",
+    "phone": "+91 63022 34003",
+    "linkedin": "https://www.linkedin.com/in/sruthi-dasari-160517252/",
+    "github": "",
+    "website": ""
+  },
+  "experience": [
+    {
+      "company": "Salesforce",
+      "title": "Intern",
+      "duration": "2023",
+      "description": [
+        "Worked on understanding and supporting sales processes.",
+        "Gained exposure to CRM systems and customer engagement practices."
+      ],
+      "tech": ["CRM", "Salesforce"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA",
+      "institute": "K.V. Subba Reddy School of Business Management",
+      "year": "2025",
+      "cgpa": "7.5"
+    },
+    {
+      "degree": "B.Com (Computer Applications)",
+      "institute": "S.T. Joseph Degree College",
+      "year": "2023",
+      "cgpa": "8.0"
+    },
+    {
+      "degree": "Intermediate",
+      "institute": "Vasavi Jr. College, Kurnool",
+      "year": "2020",
+      "cgpa": "6.7"
+    }
+  ],
+  "projects": [
+    {
+      "group": "Business & Management Projects",
+      "items": [
+        {
+          "title": "Customer Relationship Management (CRM) Strategy",
+          "desc": "Designed a CRM-based engagement model for a retail business case study, focusing on customer segmentation, retention strategies, and sales funnel optimization.",
+          "tags": ["CRM", "Customer Engagement", "Sales Strategy"],
+          "link": ""
+        },
+        {
+          "title": "Digital Marketing Campaign Analysis",
+          "desc": "Conducted a comparative study of social media marketing campaigns, analyzing ROI, click-through rates, and consumer behavior trends.",
+          "tags": ["Digital Marketing", "Market Research", "Analytics"],
+          "link": ""
+        },
+        {
+          "title": "Talent Acquisition and Recruitment Model",
+          "desc": "Created a structured recruitment and selection process framework, integrating psychometric testing and interview analysis for effective hiring decisions.",
+          "tags": ["Recruitment", "HR Analytics", "Talent Acquisition"],
+          "link": ""
+        }
+      ]
+    },
+    {
+      "group": "Academic & Analytical Projects",
+      "items": [
+        {
+          "title": "Market Research Study",
+          "desc": "Conducted a survey-based research project analyzing consumer preferences in the FMCG sector, with insights on buying behavior and price sensitivity.",
+          "tags": ["Market Research", "Consumer Behavior", "Survey Analysis"],
+          "link": ""
+        },
+        {
+          "title": "Strategic Business Planning Case",
+          "desc": "Prepared a business plan simulation including SWOT analysis, financial planning, and competitive benchmarking for a hypothetical startup.",
+          "tags": ["Strategic Planning", "Business Simulation", "SWOT Analysis"],
+          "link": ""
+        }
+      ]
+    }
+  ],
+  "skills": {
+    "Soft Skills": [
+      "Decision Making",
+      "Continuous Learner",
+      "Adaptability",
+      "Interpersonal Skills",
+      "Communication",
+      "Multi-tasking",
+      "Project Management",
+      "Negotiation",
+      "Team Player",
+      "Self-Starter",
+      "Critical Thinking"
+    ],
+    "Technical Skills": [
+      "Python (Basic)",
+      "Data Analytics",
+      "Tally (Certified, Grade A)"
+    ],
+    "Key Interests": [
+      "Customer Relationship Management",
+      "Market Research",
+      "Sales",
+      "Strategic Planning",
+      "Project Management",
+      "Digital Marketing",
+      "Recruitment and Selection",
+      "Talent Acquisition",
+      "Creativity"
+    ],
+    "Languages": ["English", "Hindi", "Telugu"]
+  },
+  "achievements": [
+    "Certified in Tally with Grade A.",
+    "NCC Cadet."
+  ],
+  "extras": {
+    "currentlyReading": {
+      "title": "Business Strategy and Digital Marketing Articles",
+      "link": ""
+    }
+  }
+}
